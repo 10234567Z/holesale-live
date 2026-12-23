@@ -25,7 +25,7 @@ It's a marketplace for offcuts,
 even before they exist.
 
 7
-00:00:15,710 --> 00:00:18,180
+00:00:15,710 --> 00:00:17,800
 I'll play both sides in a private room.
 
 8
@@ -46,7 +46,7 @@ I tell my agent to start at ₹360,
 cap it at ₹450, and publish.
 
 12
-00:00:29,790 --> 00:00:32,030
+00:00:29,790 --> 00:00:31,780
 Now I can close this tab.
 
 13
@@ -71,7 +71,7 @@ and set my price.
 I share the sizes and terms.
 
 18
-00:00:43,660 --> 00:00:46,420
+00:00:43,660 --> 00:00:46,140
 The drawing stays on this device.
 
 19
@@ -101,7 +101,7 @@ both agents traded counteroffers
 within their limits.
 
 25
-00:01:04,740 --> 00:01:08,820
+00:01:04,740 --> 00:01:08,590
 Their proposal? ₹420 for the batch.
 
 26
