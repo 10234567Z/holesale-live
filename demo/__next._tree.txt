@@ -1,6 +1,6 @@
 :HL["/holesale-live/_next/static/css/9b3744bbc949bbc7.css","style"]
-:HL["/holesale-live/_next/static/css/63394619e88169fa.css","style"]
+:HL["/holesale-live/_next/static/css/23213a2dfd60dfeb.css","style"]
 :HL["/holesale-live/mark.svg","image"]
 2:[["children",{"s":"__PAGE__","h":160}]]
 1:[["children",{"s":"demo","h":96,"c":"$Q2"}]]
-0:{"b":"NjyNTcFwmrjLuoULoTC9z","t":{"t":{"s":"","h":80,"c":"$Q1"}}}
+0:{"b":"50lvEf9WBWnfh8wlyspRC","t":{"t":{"s":"","h":80,"c":"$Q1"}}}
