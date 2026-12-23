@@ -1,0 +1,55 @@
+{
+  "brand": "Holesale",
+  "networks": [
+    {
+      "name": "holesale",
+      "front_man": "shop_guide",
+      "hocon": "./holesale.network.json",
+      "description": "Explain the current cutting job, check its fit and consult the buyer about permitted alternatives."
+    }
+  ],
+  "llm_router": {
+    "base_url": "https://api.openai.com/v1",
+    "byok_router": "https://api.openai.com/v1"
+  },
+  "allowed_peers": [
+    "https://raw.githubusercontent.com"
+  ],
+  "peer_policy": {
+    "mode": "closed",
+    "deny_origins": []
+  },
+  "deployment": {
+    "mode": "static",
+    "direct_byok": true
+  },
+  "linking": {
+    "protocol": "nsdeploy-link/v1",
+    "exports": [
+      {
+        "network": "holesale",
+        "front_man": "shop_guide",
+        "aliases": [
+          "holesale",
+          "shop_guide"
+        ],
+        "url": "https://10234567z.github.io/holesale-live/holesale"
+      }
+    ],
+    "imports": []
+  },
+  "actions": {
+    "version": 1,
+    "bridge": "./bridge/action-bridge.html",
+    "agentTools": [
+      "get_job_summary",
+      "get_fit_report"
+    ],
+    "effects": {
+      "read": [
+        "get_job_summary",
+        "get_fit_report"
+      ]
+    }
+  }
+}

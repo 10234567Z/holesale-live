@@ -1,0 +1,51 @@
+{
+  "brand": "Holesale Buyer",
+  "networks": [
+    {
+      "name": "buyer_request",
+      "front_man": "buyer_advisor",
+      "hocon": "./buyer_request.network.json",
+      "description": "Interpret buyer requirements and evaluate the supplied dimensions against explicitly allowed variants."
+    }
+  ],
+  "llm_router": {
+    "base_url": "https://api.openai.com/v1",
+    "byok_router": "https://api.openai.com/v1"
+  },
+  "allowed_peers": [],
+  "peer_policy": {
+    "mode": "closed",
+    "deny_origins": []
+  },
+  "deployment": {
+    "mode": "static",
+    "direct_byok": true
+  },
+  "linking": {
+    "protocol": "nsdeploy-link/v1",
+    "exports": [
+      {
+        "network": "buyer_request",
+        "front_man": "buyer_advisor",
+        "aliases": [
+          "buyer_request",
+          "buyer_advisor"
+        ],
+        "url": "https://raw.githubusercontent.com/10234567Z/holesale-buy/main/buyer_request"
+      }
+    ],
+    "imports": []
+  },
+  "actions": {
+    "version": 1,
+    "bridge": "./bridge/action-bridge.html",
+    "agentTools": [
+      "get_request_summary"
+    ],
+    "effects": {
+      "read": [
+        "get_request_summary"
+      ]
+    }
+  }
+}

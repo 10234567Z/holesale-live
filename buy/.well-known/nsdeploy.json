@@ -1,0 +1,15 @@
+{
+  "protocol": "nsdeploy-link/v1",
+  "exports": [
+    {
+      "network": "buyer_request",
+      "front_man": "buyer_advisor",
+      "aliases": [
+        "buyer_request",
+        "buyer_advisor"
+      ],
+      "url": "https://raw.githubusercontent.com/10234567Z/holesale-buy/main/buyer_request"
+    }
+  ],
+  "imports": []
+}
