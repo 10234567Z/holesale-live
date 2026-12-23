@@ -2,7 +2,7 @@
   "version": 1,
   "networks": {
     "holesale": {
-      "buyer_request": "https://raw.githubusercontent.com/10234567Z/holesale-buy/main/buyer_request"
+      "buyer_request": "https://raw.githubusercontent.com/10234567Z/holesale-buy/v1/buyer_request"
     }
   }
 }

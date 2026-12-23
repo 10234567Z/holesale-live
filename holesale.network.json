@@ -8,7 +8,7 @@
   },
   "max_steps": 6,
   "link_labels": {
-    "https://raw.githubusercontent.com/10234567Z/holesale-buy/main/buyer_request": "buyer request"
+    "https://raw.githubusercontent.com/10234567Z/holesale-buy/v1/buyer_request": "buyer request"
   },
   "tools": [
     {
@@ -33,7 +33,7 @@
       "tools": [
         "website_get_job_summary",
         "fit_reviewer",
-        "https://raw.githubusercontent.com/10234567Z/holesale-buy/main/buyer_request"
+        "https://raw.githubusercontent.com/10234567Z/holesale-buy/v1/buyer_request"
       ],
       "allow": {
         "to_upstream": {
