@@ -1,4 +1,4 @@
 :HL["/holesale-live/_next/static/css/a6bba8a79be03e46.css","style"]
 2:[["children",{"s":"__PAGE__","h":160}]]
 1:[["children",{"s":"_not-found","h":96,"c":"$Q2"}]]
-0:{"b":"Mw5mDaJQDb-bNzIaX4mlY","t":{"t":{"s":"","h":80,"c":"$Q1"}}}
+0:{"b":"6fG6AuuA-aZDWBLLevL3u","t":{"t":{"s":"","h":80,"c":"$Q1"}}}
