@@ -1,0 +1,49 @@
+{
+  "title": "HOLESALE: Before the first cut",
+  "duration": 112.8,
+  "chapters": [
+    {
+      "id": "sheet",
+      "title": "Six holes in one sheet",
+      "time": 0
+    },
+    {
+      "id": "buyer",
+      "title": "Set a buying agent’s limits",
+      "time": 17.9
+    },
+    {
+      "id": "workshop",
+      "title": "Offer a future offcut",
+      "time": 31.88
+    },
+    {
+      "id": "fit",
+      "title": "Check clearance and price",
+      "time": 46.24
+    },
+    {
+      "id": "network",
+      "title": "Consult the buyer network",
+      "time": 68.69
+    },
+    {
+      "id": "approval",
+      "title": "Approve and reserve",
+      "time": 91.47
+    }
+  ],
+  "transcript": [
+    "See these six holes in a planter rack? The workshop paid for the plywood inside them, too. Now, if I’m making coasters… that’s my next batch, right there.",
+    "That’s why I built HOLESALE. It’s a marketplace for offcuts, even before they exist. I’ll play both sides in a private room.",
+    "As the buyer, I need six round blanks. Ninety-five millimetres would be perfect, but ninety works. I tell my agent to start at ₹360, cap it at ₹450, and publish. Now I can close this tab.",
+    "At the workshop, I can list existing scrap. Or I can open my next cutting plan. Here’s that rack. I select the six openings and set my price. I share the sizes and terms. The drawing stays on this device.",
+    "We’ve got a match. But look at this. Ninety-five doesn’t fit inside ninety-six. Why? I need three millimetres of clearance on each side.",
+    "Switch to ninety… and all six fit.",
+    "While the buyer was away, both agents traded counteroffers within their limits. Their proposal? ₹420 for the batch.",
+    "Does the smaller size actually meet the buyer’s rules? I ask the shop agent to consult a buyer network published on another site.",
+    "First, I see the exact data. If I decline, there’s no contact. This time, I allow it once. My browser loads the buyer’s rules, runs them on my model, and checks the answer against the fit.",
+    "I approve as the seller. Still pending. Back in the buyer’s browser, I review the offer and approve. Now it’s reserved.",
+    "This was a walkthrough. No sale or payment. What excites me? One sheet, two jobs… and we found the second one before the first cut."
+  ]
+}
