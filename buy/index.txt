@@ -1,24 +1,30 @@
 1:"$Sreact.fragment"
 2:I[7121,[],""]
 3:I[4581,[],""]
-7:"static/chunks/511-00cf08e7ffb96e07.js"
-8:"static/chunks/32-2ea99a520da2be7b.js"
-9:"static/chunks/app/buy/page-ba143ee01949468d.js"
-a:I[8740,["511","$7","32","$8","329","$9"],"default"]
-b:I[484,[],"OutletBoundary"]
-c:"$Sreact.suspense"
-e:"ViewportBoundary"
-f:I[484,[],"$e"]
-11:"MetadataBoundary"
-12:I[484,[],"$11"]
-14:I[7123,[],"default",1]
-:HL["/holesale-live/_next/static/css/a6bba8a79be03e46.css","style"]
+7:"static/chunks/689-32e962a6a61c78e3.js"
+8:"static/chunks/13-6139ec0195347334.js"
+9:"static/chunks/242-1777381896682255.js"
+a:"static/chunks/587-70dd13c0a8bb3872.js"
+b:"static/chunks/625-91967504f8a96192.js"
+c:"static/chunks/658-062e9b689316f0e0.js"
+d:"static/chunks/32-05aeb060b4ade0ca.js"
+e:"static/chunks/app/buy/page-77594af44d66564f.js"
+f:I[7225,["689","$7","13","$8","242","$9","587","$a","625","$b","658","$c","32","$d","329","$e"],"default"]
+10:I[484,[],"OutletBoundary"]
+11:"$Sreact.suspense"
+13:"ViewportBoundary"
+14:I[484,[],"$13"]
+16:"MetadataBoundary"
+17:I[484,[],"$16"]
+19:I[7123,[],"default",1]
+:HL["/holesale-live/_next/static/css/9b3744bbc949bbc7.css","style"]
+:HL["/holesale-live/_next/static/css/d236fb7f120f21a0.css","style"]
 5:X
-6:[["children",{"s":"__PAGE__","h":512,"d":{"r":["$","$1","c",{"children":[["$","$La",null,{"buyer":true}],null,["$","$Lb",null,{"children":["$","$c",null,{"name":"Next.MetadataOutlet","children":"$@d"}]}]]}],"p":false,"v":null}}]]
+6:[["children",{"s":"__PAGE__","h":512,"d":{"r":["$","$1","c",{"children":[["$","$Lf",null,{"buyer":true}],[["$","link","0",{"rel":"stylesheet","href":"/holesale-live/_next/static/css/d236fb7f120f21a0.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}]],["$","$L10",null,{"children":["$","$11",null,{"name":"Next.MetadataOutlet","children":"$@12"}]}]]}],"p":false,"v":null}}]]
 4:[["children",{"s":"buy","h":512,"d":{"r":["$","$1","c",{"children":[null,["$","$L2",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$L3",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":"$undefined","forbidden":"$undefined","unauthorized":"$undefined"}]]}],"p":false,"v":"$5"},"c":"$Q6"}]]
-0:{"P":null,"c":["","buy",""],"q":"","i":false,"t":{"t":{"s":"","h":528,"d":{"r":["$","$1","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/holesale-live/_next/static/css/a6bba8a79be03e46.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}]],["$","html",null,{"lang":"en","children":["$","body",null,{"children":["$","$L2",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$L3",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":[[["$","title",null,{"children":"404: This page could not be found."}],["$","div",null,{"style":{"fontFamily":"system-ui,\"Segoe UI\",Roboto,Helvetica,Arial,sans-serif,\"Apple Color Emoji\",\"Segoe UI Emoji\"","height":"100vh","textAlign":"center","display":"flex","flexDirection":"column","alignItems":"center","justifyContent":"center"},"children":["$","div",null,{"children":[["$","style",null,{"dangerouslySetInnerHTML":{"__html":"body{color:#000;background:#fff;margin:0}.next-error-h1{border-right:1px solid rgba(0,0,0,.3)}@media (prefers-color-scheme:dark){body{color:#fff;background:#000}.next-error-h1{border-right:1px solid rgba(255,255,255,.3)}}"}}],["$","h1",null,{"className":"next-error-h1","style":{"display":"inline-block","margin":"0 20px 0 0","padding":"0 23px 0 0","fontSize":24,"fontWeight":500,"verticalAlign":"top","lineHeight":"49px"},"children":404}],["$","div",null,{"style":{"display":"inline-block"},"children":["$","h2",null,{"style":{"fontSize":14,"fontWeight":400,"lineHeight":"49px","margin":0},"children":"This page could not be found."}]}]]}]}]],[]],"forbidden":"$undefined","unauthorized":"$undefined"}]}]}]]}],"p":false,"v":null},"c":"$Q4"},"h":{"r":["$","$1","h",{"children":[null,["$","$Lf",null,{"children":"$L10"}],["$","$L12",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$c",null,{"name":"Next.Metadata","children":"$L13"}]}],null]}],null]}],"p":false,"v":null}},"m":"$undefined","G":["$14",[]],"S":true,"r":"$undefined","s":"$undefined","a":"$undefined","p":"$undefined","d":"$undefined","b":"SqlsHFV79LUHnSDETazDl"}
+0:{"P":null,"c":["","buy",""],"q":"","i":false,"t":{"t":{"s":"","h":528,"d":{"r":["$","$1","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/holesale-live/_next/static/css/9b3744bbc949bbc7.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}]],["$","html",null,{"lang":"en","children":["$","body",null,{"children":["$","$L2",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$L3",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":[[["$","title",null,{"children":"404: This page could not be found."}],["$","div",null,{"style":{"fontFamily":"system-ui,\"Segoe UI\",Roboto,Helvetica,Arial,sans-serif,\"Apple Color Emoji\",\"Segoe UI Emoji\"","height":"100vh","textAlign":"center","display":"flex","flexDirection":"column","alignItems":"center","justifyContent":"center"},"children":["$","div",null,{"children":[["$","style",null,{"dangerouslySetInnerHTML":{"__html":"body{color:#000;background:#fff;margin:0}.next-error-h1{border-right:1px solid rgba(0,0,0,.3)}@media (prefers-color-scheme:dark){body{color:#fff;background:#000}.next-error-h1{border-right:1px solid rgba(255,255,255,.3)}}"}}],["$","h1",null,{"className":"next-error-h1","style":{"display":"inline-block","margin":"0 20px 0 0","padding":"0 23px 0 0","fontSize":24,"fontWeight":500,"verticalAlign":"top","lineHeight":"49px"},"children":404}],["$","div",null,{"style":{"display":"inline-block"},"children":["$","h2",null,{"style":{"fontSize":14,"fontWeight":400,"lineHeight":"49px","margin":0},"children":"This page could not be found."}]}]]}]}]],[]],"forbidden":"$undefined","unauthorized":"$undefined"}]}]}]]}],"p":false,"v":null},"c":"$Q4"},"h":{"r":["$","$1","h",{"children":[null,["$","$L14",null,{"children":"$L15"}],["$","$L17",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$11",null,{"name":"Next.Metadata","children":"$L18"}]}],null]}],null]}],"p":false,"v":null}},"m":"$undefined","G":["$19",[]],"S":true,"r":"$undefined","s":"$undefined","a":"$undefined","p":"$undefined","d":"$undefined","b":"NZIa3_Umi4Hvq88t3_XKv"}
 5:C
-10:[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}]]
-15:I[6869,[],"IconMark"]
-d:null
-13:[["$","title","0",{"children":"HOLESALE — Request blanks"}],["$","meta","1",{"name":"description","content":"Fit another batch into unused sheet material. Check clearances in your browser and exchange signed quotes without sending the drawing."}],["$","meta","2",{"name":"referrer","content":"no-referrer"}],["$","link","3",{"rel":"icon","href":"/holesale-live/mark.svg"}],["$","$L15","4",{}]]
+15:[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}]]
+1a:I[6869,[],"IconMark"]
+12:null
+18:[["$","title","0",{"children":"HOLESALE — Request blanks"}],["$","meta","1",{"name":"description","content":"Buy and sell leftover sheet material. Post a request or a measured offcut, match usable areas and negotiate a batch price before the first cut."}],["$","meta","2",{"name":"referrer","content":"no-referrer"}],["$","link","3",{"rel":"icon","href":"/holesale-live/mark.svg"}],["$","$L1a","4",{}]]

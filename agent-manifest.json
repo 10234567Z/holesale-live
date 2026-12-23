@@ -5,7 +5,7 @@
       "name": "holesale",
       "front_man": "shop_guide",
       "hocon": "./holesale.network.json",
-      "description": "Explain the current cutting job, check its fit and consult the buyer about permitted alternatives."
+      "description": "Explain the live offcut market, review a batch fit, and consult the linked buyer agent about permitted alternatives."
     }
   ],
   "llm_router": {
@@ -42,11 +42,13 @@
     "version": 1,
     "bridge": "./bridge/action-bridge.html",
     "agentTools": [
+      "get_market_summary",
       "get_job_summary",
       "get_fit_report"
     ],
     "effects": {
       "read": [
+        "get_market_summary",
         "get_job_summary",
         "get_fit_report"
       ]
